@@ -1,0 +1,34 @@
+    body {
+      font-family: Tahoma;
+      background-color: #f4f4f4;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .photo-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .photo-card img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+
+    .photo-title {
+      margin-top: 10px;
+      font-size: 14px;
+    }
